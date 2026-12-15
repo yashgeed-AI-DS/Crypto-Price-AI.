@@ -1,0 +1,15 @@
+groq
+rich
+python-dotenv
+langchain-groq
+langchain
+pydantic
+langchain_classic
+langchain-tavily
+langchain-community
+langchain_huggingface
+langchain_chroma
+langgraph
+beautifulsoup4
+fastapi
+streamlit
